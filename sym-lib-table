@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "LMG2100EVM-078-altium-import")(type "KiCad")(uri "${KIPRJMOD}/LMG2100EVM-078-altium-import.kicad_sym")(options "")(descr ""))
+)
