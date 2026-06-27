@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 1e-06,
+          "width": 1e-06
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,7 +52,16 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|138341100|107202580|88cdcb5b-0d46-447a-80ec-06ddffe6ad23|ad990be0-1616-4f45-9b62-6e7e34c51bc5",
+          ""
+        ],
+        [
+          "unresolved_variable|384556000|135722395|6cec297f-3bae-4b63-9bd9-8f4adf4cdeae|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -497,7 +506,12 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "All Nets",
+        "pattern": "PGND"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
